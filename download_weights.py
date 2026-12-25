@@ -15,12 +15,22 @@ def main():
                 print("Weights already downloaded and verified.")
                 return
     partial = target.with_suffix(".pth.part")
-    request = urllib.request.Request(manifest["download_url"], headers={"User-Agent": "SGDSNet"})
     digest = hashlib.sha256()
-    with urllib.request.urlopen(request, timeout=60) as response, partial.open("wb") as output:
-        while block := response.read(1024 * 1024):
-            output.write(block)
-            digest.update(block)
+    parts = manifest.get("parts", [{"url": manifest.get("download_url")}])
+    with partial.open("wb") as output:
+        for i, part in enumerate(parts, 1):
+            print(f"Downloading part {i}/{len(parts)}", flush=True)
+            request = urllib.request.Request(part["url"], headers={"User-Agent": "SGDSNet"})
+            part_digest = hashlib.sha256()
+            count = 0
+            with urllib.request.urlopen(request, timeout=90) as response:
+                while block := response.read(1024 * 1024):
+                    output.write(block)
+                    digest.update(block)
+                    part_digest.update(block)
+                    count += len(block)
+            if "sha256" in part and (count != part["bytes"] or part_digest.hexdigest() != part["sha256"]):
+                raise RuntimeError(f"Part {i} failed size or checksum verification")
     if partial.stat().st_size != manifest["bytes"] or digest.hexdigest() != manifest["sha256"]:
         partial.unlink()
         raise RuntimeError("Downloaded checkpoint failed size or checksum verification")

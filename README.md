@@ -64,6 +64,6 @@ Provide the **raw, unnormalized** values using the keys in [examples/clinical.js
 
 ## Weights
 
-The checkpoint is attached to [release v0.1.0](https://github.com/arronwyr/SGDSNet/releases/tag/v0.1.0). `download_weights.py` verifies the checksum in [weights/manifest.json](weights/manifest.json). The full model checkpoint contains the shared U-Net and both specialists; no separate initialization weights are required.
+The checkpoint is attached in parts to [release v0.1.1](https://github.com/arronwyr/SGDSNet/releases/tag/v0.1.1). `download_weights.py` automatically combines the parts into `weights/sgdsnet.pth` and verifies the checksums in [weights/manifest.json](weights/manifest.json). The full model checkpoint contains the shared U-Net and both specialists; no separate initialization weights are required.
 
 This repository is a research inference implementation.

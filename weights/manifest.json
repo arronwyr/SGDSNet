@@ -6,5 +6,144 @@
   "sha256": "89117c83c61d28984150450f550222ea2261f0655047ddbba95a3be6fa7f24e7",
   "bytes": 190421187,
   "source_checkpoint_sha256": "9d3975d0255e38fc57695c9912a781d332dbc7a6a63af7b386f9a41e63c66ec8",
-  "download_url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.0/sgdsnet.pth"
+  "parts": [
+    {
+      "name": "sgdsnet.pth.part01",
+      "bytes": 8388608,
+      "sha256": "dcd82326f3f2002db407c49ba2462417d95c1fd1edd26917c14f04487a1e3677",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part01"
+    },
+    {
+      "name": "sgdsnet.pth.part02",
+      "bytes": 8388608,
+      "sha256": "df28588b6e53aab9ec716b62a294565bbe00a717d26e04857f831f87cddacccb",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part02"
+    },
+    {
+      "name": "sgdsnet.pth.part03",
+      "bytes": 8388608,
+      "sha256": "5a8373148b28982906cf11e3487c80ffd081cd7199b284e9a8c8b4063c5cd1bb",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part03"
+    },
+    {
+      "name": "sgdsnet.pth.part04",
+      "bytes": 8388608,
+      "sha256": "a2ab2bc01b8f84dca914af2a4b0f6656bf70c33d560b0269105975b1fafa11b4",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part04"
+    },
+    {
+      "name": "sgdsnet.pth.part05",
+      "bytes": 8388608,
+      "sha256": "d2fbdbaf0877cdb35b790bc58be18ad817033a5f6e3798375cb3209155cdc62f",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part05"
+    },
+    {
+      "name": "sgdsnet.pth.part06",
+      "bytes": 8388608,
+      "sha256": "d8f180e49f4af3371bb16593b0a7e65b0b3752d6a78d108fc98310a2f669e8e1",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part06"
+    },
+    {
+      "name": "sgdsnet.pth.part07",
+      "bytes": 8388608,
+      "sha256": "8acdb5537fa0169628b74ab72549c7eab242b402cf0feec8e9b4af6024153974",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part07"
+    },
+    {
+      "name": "sgdsnet.pth.part08",
+      "bytes": 8388608,
+      "sha256": "f941f05411ee67599751fb354cc94ce82003c5ccaa8b5a1ad37a1bf165f63168",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part08"
+    },
+    {
+      "name": "sgdsnet.pth.part09",
+      "bytes": 8388608,
+      "sha256": "7844e6d39df1e109a83051cfae03b577dfaa58422cf6ac2fb44f427f0257b09f",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part09"
+    },
+    {
+      "name": "sgdsnet.pth.part10",
+      "bytes": 8388608,
+      "sha256": "275810086b093b42b5a6772b4a9d93204ba0908f801980a597458b0f57602e16",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part10"
+    },
+    {
+      "name": "sgdsnet.pth.part11",
+      "bytes": 8388608,
+      "sha256": "998cb1947b971ae6a6b124bde9c8d64649524d7d8a289ee281e64933e90eead2",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part11"
+    },
+    {
+      "name": "sgdsnet.pth.part12",
+      "bytes": 8388608,
+      "sha256": "ad6c625f164c0405e87da04b96549275da4ada3a51fb3acf605f5e29bc278e64",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part12"
+    },
+    {
+      "name": "sgdsnet.pth.part13",
+      "bytes": 8388608,
+      "sha256": "59d5809a476b823f6c33fe3aab0c122ed41c33d49cddcea4285d0db0515d5e83",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part13"
+    },
+    {
+      "name": "sgdsnet.pth.part14",
+      "bytes": 8388608,
+      "sha256": "246a8d1a853fa5766c1ad8ccfabf7c0a14b6d4a759f8d2a539cdacd2c99eba14",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part14"
+    },
+    {
+      "name": "sgdsnet.pth.part15",
+      "bytes": 8388608,
+      "sha256": "24770a76284c61dfef0c746e35d24e4821675eed967abf2d6e45205642df3ca1",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part15"
+    },
+    {
+      "name": "sgdsnet.pth.part16",
+      "bytes": 8388608,
+      "sha256": "b9c8966e8db900ffd2ef20e675f9507e6c3f9972be9da9b88e94b3ab7049f71d",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part16"
+    },
+    {
+      "name": "sgdsnet.pth.part17",
+      "bytes": 8388608,
+      "sha256": "96b228c819ef8e66a3dc2e7e8ca97df5b5d111cbf7bf9bb8ef5954780dc349bc",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part17"
+    },
+    {
+      "name": "sgdsnet.pth.part18",
+      "bytes": 8388608,
+      "sha256": "bd0d2975e61b2fe6250939da6bc8e56d5d5b779c9cdc7cec3e1872bad840d4a4",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part18"
+    },
+    {
+      "name": "sgdsnet.pth.part19",
+      "bytes": 8388608,
+      "sha256": "080d3aef6f5287c8ddf4f176cbb4d334bba49e54272b6296d4e5cf02856381d4",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part19"
+    },
+    {
+      "name": "sgdsnet.pth.part20",
+      "bytes": 8388608,
+      "sha256": "7d5271fd525c72f9a893eee9a167d62eaabf83196ac9198962ac5788cdecc33d",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part20"
+    },
+    {
+      "name": "sgdsnet.pth.part21",
+      "bytes": 8388608,
+      "sha256": "d8d6ba004ef44c7ef197acb45d8b58c719207ba5746a1da62dc0ebe027c5ee3d",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part21"
+    },
+    {
+      "name": "sgdsnet.pth.part22",
+      "bytes": 8388608,
+      "sha256": "8328bb2a9685a6db99fb1a73cd19b2402f6d811edcf5b50b887e4c1ae8288ccc",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part22"
+    },
+    {
+      "name": "sgdsnet.pth.part23",
+      "bytes": 5871811,
+      "sha256": "687cb8bb019875f639ffeecd1acd776a7783d76e908a5344f13a0e10dc4b63ec",
+      "url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.1/sgdsnet.pth.part23"
+    }
+  ]
 }
