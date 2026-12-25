@@ -1,0 +1,10 @@
+{
+  "architecture": "SGDSNet",
+  "format": "PyTorch state_dict",
+  "num_classes": 10,
+  "clinical_variables": 16,
+  "sha256": "89117c83c61d28984150450f550222ea2261f0655047ddbba95a3be6fa7f24e7",
+  "bytes": 190421187,
+  "source_checkpoint_sha256": "9d3975d0255e38fc57695c9912a781d332dbc7a6a63af7b386f9a41e63c66ec8",
+  "download_url": "https://github.com/arronwyr/SGDSNet/releases/download/v0.1.0/sgdsnet.pth"
+}

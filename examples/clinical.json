@@ -1,0 +1,18 @@
+{
+  "age": 60,
+  "gender": 1,
+  "duration": 30,
+  "livestock": 0,
+  "tb": 0,
+  "tumor_hx": 0,
+  "trauma": 0,
+  "hormone": 0,
+  "wbc": 6.0,
+  "neu_pct": 60.0,
+  "lym": 1.8,
+  "lym_pct": 30.0,
+  "esr": 10.0,
+  "crp": 3.0,
+  "pct": 0.03,
+  "alp": 80.0
+}
